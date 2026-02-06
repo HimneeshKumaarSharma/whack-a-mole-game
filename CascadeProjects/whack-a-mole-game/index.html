@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whack-a-Mole Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Whack-a-Mole</h1>
+            <div class="score-board">
+                <div class="score">
+                    <span>Score: </span>
+                    <span id="score">0</span>
+                </div>
+                <div class="time">
+                    <span>Time: </span>
+                    <span id="time">30</span>
+                </div>
+            </div>
+        </header>
+        
+        <main>
+            <div class="game-board">
+                <div class="hole" data-hole="1">
+                    <div class="mole"></div>
+                </div>
+                <div class="hole" data-hole="2">
+                    <div class="mole"></div>
+                </div>
+                <div class="hole" data-hole="3">
+                    <div class="mole"></div>
+                </div>
+                <div class="hole" data-hole="4">
+                    <div class="mole"></div>
+                </div>
+                <div class="hole" data-hole="5">
+                    <div class="mole"></div>
+                </div>
+                <div class="hole" data-hole="6">
+                    <div class="mole"></div>
+                </div>
+                <div class="hole" data-hole="7">
+                    <div class="mole"></div>
+                </div>
+                <div class="hole" data-hole="8">
+                    <div class="mole"></div>
+                </div>
+                <div class="hole" data-hole="9">
+                    <div class="mole"></div>
+                </div>
+            </div>
+            
+            <div class="controls">
+                <button id="startBtn" class="btn">Start Game</button>
+                <button id="stopBtn" class="btn">Stop</button>
+                <button id="resetBtn" class="btn">Reset</button>
+                <div class="difficulty">
+                    <label for="difficulty">Difficulty:</label>
+                    <select id="difficulty">
+                        <option value="easy">Easy</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="hard">Hard</option>
+                    </select>
+                </div>
+                <button id="themeToggle" class="btn theme-btn">🌙 Dark Mode</button>
+            </div>
+        </main>
+        
+        <div class="game-over" id="gameOver">
+            <h2>Game Over!</h2>
+            <p>Your final score: <span id="finalScore">0</span></p>
+            <button id="playAgainBtn" class="btn">Play Again</button>
+        </div>
+        
+        <div class="welcome-screen" id="welcomeScreen">
+            <div class="welcome-content">
+                <h1>🎮 Welcome to Whack-a-Mole! 🎮</h1>
+                <p>Hello, Player! Get ready for an exciting mole-whacking adventure!</p>
+                <div class="instructions">
+                    <h3>How to Play:</h3>
+                    <ul>
+                        <li>🎯 Click on moles when they appear from holes</li>
+                        <li>⚡ Each successful whack earns you 10 points</li>
+                        <li>⏱️ You have 30 seconds to score as many points as possible</li>
+                        <li>🏆 Challenge yourself with different difficulty levels</li>
+                    </ul>
+                </div>
+                <div class="player-settings">
+                    <div class="player-name">
+                        <label for="playerNameInput">Enter your name:</label>
+                        <input type="text" id="playerNameInput" placeholder="Your name" maxlength="20">
+                    </div>
+                    <div class="game-time">
+                        <label for="gameTimeInput">Game Time (seconds):</label>
+                        <select id="gameTimeInput">
+                            <option value="15">15 seconds</option>
+                            <option value="30" selected>30 seconds</option>
+                            <option value="45">45 seconds</option>
+                            <option value="60">60 seconds</option>
+                            <option value="custom">Custom...</option>
+                        </select>
+                        <input type="number" id="customTimeInput" placeholder="Enter seconds" min="10" max="300" style="display: none;">
+                    </div>
+                </div>
+                <button id="startFromWelcomeBtn" class="btn start-btn">Start Playing!</button>
+            </div>
+        </div>
+        
+        <footer class="author-footer">
+            <p>Created by Himneesh Kumaar Sharma</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
